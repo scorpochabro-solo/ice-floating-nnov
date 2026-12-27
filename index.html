@@ -20,10 +20,13 @@
   <meta property="og:image:alt" content="Айс-флоатинг среди льда в красном гидрокостюме">
   <meta name="twitter:card" content="summary_large_image">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"#organizer","name":"SUPNNOV","telephone":"+79524518222","sameAs":["https://t.me/Supnnov24","https://t.me/Icefloatingnnov"]},{"@type":"Service","@id":"#outing","name":"Айс-флоатинг","alternateName":"Ice Floating","provider":{"@id":"#organizer"},"serviceType":"Айс-флоатинг на озере","areaServed":{"@type":"AdministrativeArea","name":"Нижегородская область"},"description":"Прогулка на сапах и плавание в сухом гидрокостюме с инструктором. Программа длится 2–2,5 часа."}]}</script>
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(aspect-ratio &lt; 11/20)" imagesrcset="/ice-floating-nnov/images/portrait-sm.avif 570w, /ice-floating-nnov/images/portrait-md.avif 780w, /ice-floating-nnov/images/portrait.avif 863w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(min-aspect-ratio: 11/20) and (max-aspect-ratio: 6/7)" imagesrcset="/ice-floating-nnov/images/tablet-sm.avif 840w, /ice-floating-nnov/images/tablet.avif 1122w" imagesizes="100vw">
+  <link rel="preload" as="image" type="image/avif" fetchpriority="high" media="(aspect-ratio &gt; 6/7)" imagesrcset="/ice-floating-nnov/images/aerial-sm.avif 840w, /ice-floating-nnov/images/aerial-md.avif 1280w, /ice-floating-nnov/images/aerial.avif 1672w" imagesizes="100vw">
   <link rel="preload" as="font" href="/ice-floating-nnov/fonts/oswald-cyrillic.woff2" type="font/woff2" crossorigin>
   <link rel="icon" href="/ice-floating-nnov/mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="/ice-floating-nnov/assets/index-Ckz1Wtb0.js"></script>
-  <link rel="stylesheet" crossorigin href="/ice-floating-nnov/assets/index-CnvrMILQ.css">
+  <script type="module" crossorigin src="/ice-floating-nnov/assets/index-QYkw-IiN.js"></script>
+  <link rel="stylesheet" crossorigin href="/ice-floating-nnov/assets/index-Bqjg4Unk.css">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="vectors" aria-hidden="true">
@@ -59,12 +62,15 @@
     <section class="hero shell" id="start" aria-labelledby="title">
       <div class="hero-background">
         <picture class="hero-slide is-current">
+          <source type="image/avif" media="(min-aspect-ratio: 11/20) and (max-aspect-ratio: 6/7)" srcset="/ice-floating-nnov/images/tablet-sm.avif 840w, /ice-floating-nnov/images/tablet.avif 1122w" sizes="100vw">
+          <source type="image/avif" media="(max-aspect-ratio: 11/20)" srcset="/ice-floating-nnov/images/portrait-sm.avif 570w, /ice-floating-nnov/images/portrait-md.avif 780w, /ice-floating-nnov/images/portrait.avif 863w" sizes="100vw">
+          <source type="image/avif" srcset="/ice-floating-nnov/images/aerial-sm.avif 840w, /ice-floating-nnov/images/aerial-md.avif 1280w, /ice-floating-nnov/images/aerial.avif 1672w" sizes="100vw">
           <source media="(min-aspect-ratio: 11/20) and (max-aspect-ratio: 6/7)" srcset="/ice-floating-nnov/images/tablet-sm.webp 840w, /ice-floating-nnov/images/tablet.webp 1122w" sizes="100vw">
           <source media="(max-aspect-ratio: 11/20)" srcset="/ice-floating-nnov/images/portrait-sm.webp 570w, /ice-floating-nnov/images/portrait-md.webp 748w, /ice-floating-nnov/images/portrait.webp 863w" sizes="100vw">
           <img src="/ice-floating-nnov/images/aerial.webp" srcset="/ice-floating-nnov/images/aerial-sm.webp 840w, /ice-floating-nnov/images/aerial.webp 1672w" sizes="100vw" fetchpriority="high" width="1672" height="941" alt="Человек в красном гидрокостюме свободно лежит на воде между льдинами">
         </picture>
-        <picture class="hero-slide" aria-hidden="true"><img data-src="images/surin.webp" alt="Светящиеся сапы на Сурини в сумерках" width="1672" height="941"></picture>
-        <picture class="hero-slide" aria-hidden="true"><img data-src="images/spring.webp" alt="Два сапа у синей воронки подводного источника" width="1672" height="941"></picture>
+        <picture class="hero-slide" aria-hidden="true"><img data-photo="surin" decoding="async" alt="Светящиеся сапы на Сурини в сумерках" width="1672" height="941"></picture>
+        <picture class="hero-slide" aria-hidden="true"><img data-photo="spring" decoding="async" alt="Два сапа у синей воронки подводного источника" width="1672" height="941"></picture>
       </div>
       <canvas class="surface" aria-hidden="true"></canvas>
       <div class="hero-content">
@@ -74,7 +80,7 @@
         <div class="hero-actions">
           <a class="button button-red" href="#sessions">Выбрать сеанс <svg class="se" aria-hidden="true"><use href="#arrow"/></svg></a>
           <button type="button" class="places-link js" data-story="spring" aria-haspopup="dialog">
-            <span class="miniatures" aria-hidden="true"><img src="/ice-floating-nnov/images/thumbs/surin.webp" width="52" height="58" alt=""><img src="/ice-floating-nnov/images/thumbs/spring.webp" width="52" height="58" alt=""></span>
+            <span class="miniatures" aria-hidden="true"><img fetchpriority="low" decoding="async" src="/ice-floating-nnov/images/thumbs/surin.webp" width="52" height="58" alt=""><img fetchpriority="low" decoding="async" src="/ice-floating-nnov/images/thumbs/spring.webp" width="52" height="58" alt=""></span>
             <span>Где плывём</span>
           </button>
         </div>
@@ -104,12 +110,26 @@
     <section class="experience shell" id="experience" aria-labelledby="process-title">
       <div class="process-photo reveal-media">
         <picture>
-          <source type="image/avif" media="(max-width: 600px)" srcset="/ice-floating-nnov/images/paddle-mobile.avif">
-          <img loading="lazy" decoding="async" width="1122" height="1402" src="/ice-floating-nnov/images/paddle.webp" srcset="/ice-floating-nnov/images/paddle-sm.webp 840w, /ice-floating-nnov/images/paddle.webp 1122w" sizes="(max-width:760px) 90vw, 42vw" alt="Девушка гребёт на сапе вдоль заснеженных ив. Под доской видно траву на дне" data-stage="lake" data-scene="paddle">
+          <source data-teaser media="(scripting: enabled)" srcset="/ice-floating-nnov/images/thumbs/paddle.webp">
+          <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/paddle-mobile.avif">
+          <source type="image/avif" srcset="/ice-floating-nnov/images/paddle-sm.avif 840w, /ice-floating-nnov/images/paddle.avif 1122w" sizes="42vw">
+          <img loading="lazy" decoding="async" fetchpriority="low" width="1122" height="1402" src="/ice-floating-nnov/images/paddle.webp" srcset="/ice-floating-nnov/images/paddle-sm.webp 840w, /ice-floating-nnov/images/paddle.webp 1122w" sizes="(max-width:760px) 90vw, 42vw" alt="Девушка гребёт на сапе вдоль заснеженных ив. Под доской видно траву на дне" data-stage="lake" data-scene="paddle">
         </picture>
-        <img loading="lazy" decoding="async" width="1672" height="941" src="/ice-floating-nnov/images/surin.webp" alt="Вечерняя прогулка на прозрачном сапе с подсветкой" data-stage="night" data-scene="surin" hidden>
-        <img loading="lazy" decoding="async" width="1536" height="1024" src="/ice-floating-nnov/images/circle.webp" alt="Пятеро гостей взялись за руки и сложили звезду на воде" data-stage="star" data-scene="circle" hidden>
-        <img loading="lazy" decoding="async" width="1122" height="1402" src="/ice-floating-nnov/images/tea-sm.webp" alt="Травяной чай и блины в палатке у озера" data-stage="after" data-scene="tea" hidden>
+        <picture>
+          <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/surin-mobile.avif">
+          <source type="image/avif" srcset="/ice-floating-nnov/images/surin.avif">
+          <img loading="lazy" decoding="async" width="1672" height="941" src="/ice-floating-nnov/images/surin.webp" srcset="/ice-floating-nnov/images/surin-sm.webp 840w, /ice-floating-nnov/images/surin.webp 1672w" sizes="(max-width:760px) 90vw, 42vw" alt="Вечерняя прогулка на прозрачном сапе с подсветкой" data-stage="night" data-scene="surin" hidden>
+        </picture>
+        <picture>
+          <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/circle-sm.avif">
+          <source type="image/avif" srcset="/ice-floating-nnov/images/circle.avif">
+          <img loading="lazy" decoding="async" width="1536" height="1024" src="/ice-floating-nnov/images/circle.webp" srcset="/ice-floating-nnov/images/circle-sm.webp 840w, /ice-floating-nnov/images/circle.webp 1536w" sizes="(max-width:760px) 90vw, 42vw" alt="Пятеро гостей взялись за руки и сложили звезду на воде" data-stage="star" data-scene="circle" hidden>
+        </picture>
+        <picture>
+          <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/tea-sm.avif">
+          <source type="image/avif" srcset="/ice-floating-nnov/images/tea.avif">
+          <img loading="lazy" decoding="async" width="1122" height="1402" src="/ice-floating-nnov/images/tea-sm.webp" alt="Травяной чай и блины в палатке у озера" data-stage="after" data-scene="tea" hidden>
+        </picture>
         <button type="button" class="view-story js" data-story="paddle" aria-haspopup="dialog">
           <span>Места и маршрут</span><span class="circle"><svg class="ne" aria-hidden="true"><use href="#arrow"/></svg></span>
         </button>
@@ -155,7 +175,7 @@
       </div>
       <div class="viewer">
         <div class="model" data-status="idle">
-          <img loading="lazy" src="/ice-floating-nnov/images/suit.webp" srcset="/ice-floating-nnov/images/suit-sm.webp 592w, /ice-floating-nnov/images/suit.webp 1040w" sizes="(max-width:760px) 80vw, 40vw" alt="Красный гидрокостюм с защитным капюшоном, рукавицами и сапогами" width="1040" height="1328">
+          <img loading="lazy" decoding="async" fetchpriority="low" src="/ice-floating-nnov/images/suit.webp" srcset="/ice-floating-nnov/images/suit-sm.webp 592w, /ice-floating-nnov/images/suit.webp 1040w" sizes="(max-width:760px) 80vw, 40vw" alt="Красный гидрокостюм с защитным капюшоном, рукавицами и сапогами" width="1040" height="1328">
         </div>
         <noscript><img class="static-board" src="/ice-floating-nnov/images/board.webp" width="1040" height="1328" loading="lazy" alt="Рендер прозрачного сапа и весла из Blender"><small>Студийный рендер. Для вращения нужен JavaScript.</small></noscript>
         <div class="rotate-tools" hidden>
@@ -184,10 +204,15 @@
       <div class="session-layout">
         <div class="session-image reveal-media">
           <picture>
-            <source type="image/avif" media="(max-width: 600px)" srcset="/ice-floating-nnov/images/spring-mobile.avif">
+            <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/spring-mobile.avif">
+            <source type="image/avif" srcset="/ice-floating-nnov/images/spring.avif">
             <img width="1672" height="941" loading="lazy" decoding="async" fetchpriority="low" src="/ice-floating-nnov/images/spring.webp" srcset="/ice-floating-nnov/images/spring-sm.webp 840w, /ice-floating-nnov/images/spring.webp 1672w" sizes="(max-width:760px) 90vw, 46vw" alt="Вид сверху на сапы и бирюзовую воду Ключика у заснеженного берега" data-backdrop="day">
           </picture>
-          <img width="1672" height="941" loading="lazy" src="/ice-floating-nnov/images/surin.webp" srcset="/ice-floating-nnov/images/surin-sm.webp 840w, /ice-floating-nnov/images/surin.webp 1672w" sizes="(max-width:760px) 90vw, 46vw" alt="Прозрачный сап на вечерней реке в свете гирлянд" data-backdrop="night" hidden>
+          <picture>
+            <source type="image/avif" media="(max-width: 760px)" srcset="/ice-floating-nnov/images/surin-mobile.avif">
+            <source type="image/avif" srcset="/ice-floating-nnov/images/surin.avif">
+            <img width="1672" height="941" loading="lazy" decoding="async" src="/ice-floating-nnov/images/surin.webp" srcset="/ice-floating-nnov/images/surin-sm.webp 840w, /ice-floating-nnov/images/surin.webp 1672w" sizes="(max-width:760px) 90vw, 46vw" alt="Прозрачный сап на вечерней реке в свете гирлянд" data-backdrop="night" hidden>
+          </picture>
           <button type="button" class="view-story js" data-story="spring" aria-haspopup="dialog">
             <span>Увидеть Ключик</span><span class="circle"><svg class="ne" aria-hidden="true"><use href="#arrow"/></svg></span>
           </button>
@@ -240,7 +265,11 @@
       </div>
     </section>
     <section class="booking" id="booking" aria-labelledby="booking-title">
-      <div class="booking-bg"><img loading="lazy" src="/ice-floating-nnov/images/shore.webp" srcset="/ice-floating-nnov/images/shore-sm.webp 840w, /ice-floating-nnov/images/shore.webp 1860w" sizes="100vw" width="1860" height="846" alt="Два сапа на зимнем озере на фоне заснеженных деревьев"></div>
+      <picture class="booking-bg">
+        <source type="image/avif" media="(max-width: 760px) and (orientation: portrait)" srcset="/ice-floating-nnov/images/shore-mobile.avif">
+        <source type="image/avif" srcset="/ice-floating-nnov/images/shore.avif">
+        <img loading="lazy" decoding="async" src="/ice-floating-nnov/images/shore.webp" srcset="/ice-floating-nnov/images/shore-sm.webp 840w, /ice-floating-nnov/images/shore.webp 1860w" sizes="100vw" width="1860" height="846" alt="Два сапа на зимнем озере на фоне заснеженных деревьев">
+      </picture>
       <div class="booking-copy shell">
         <h2 class="display" id="booking-title">На озеро<span class="red">?</span></h2>
         <p class="lead">Демонстрационная версия сайта. Время, стоимость и место встречи подтвердит команда SUPNNOV.</p>
