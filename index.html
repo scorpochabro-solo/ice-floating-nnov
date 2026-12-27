@@ -22,8 +22,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"#organizer","name":"SUPNNOV","telephone":"+79524518222","sameAs":["https://t.me/Supnnov24","https://t.me/Icefloatingnnov"]},{"@type":"Service","@id":"#outing","name":"Айс-флоатинг","alternateName":"Ice Floating","provider":{"@id":"#organizer"},"serviceType":"Айс-флоатинг на озере","areaServed":{"@type":"AdministrativeArea","name":"Нижегородская область"},"description":"Прогулка на сапах и плавание в сухом гидрокостюме с инструктором. Программа длится 2–2,5 часа."}]}</script>
   <link rel="preload" as="font" href="/ice-floating-nnov/fonts/oswald-cyrillic.woff2" type="font/woff2" crossorigin>
   <link rel="icon" href="/ice-floating-nnov/mark.svg" type="image/svg+xml">
-  <script type="module" crossorigin src="/ice-floating-nnov/assets/index-Ct-7uoQ9.js"></script>
-  <link rel="stylesheet" crossorigin href="/ice-floating-nnov/assets/index-B7vwpdmY.css">
+  <script type="module" crossorigin src="/ice-floating-nnov/assets/index-Ckz1Wtb0.js"></script>
+  <link rel="stylesheet" crossorigin href="/ice-floating-nnov/assets/index-CnvrMILQ.css">
 </head>
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" class="vectors" aria-hidden="true">
@@ -69,7 +69,7 @@
       <canvas class="surface" aria-hidden="true"></canvas>
       <div class="hero-content">
         <a class="location" href="#meeting"><svg aria-hidden="true"><use href="#pin"/></svg><span id="lake-name">Озеро Ключик</span><i></i><span id="lake-region">Нижегородская область</span></a>
-        <h1 class="display" id="title" aria-label="Айс-флоатинг на озере Ключик"><span class="line"><span>Айс<span class="dash">-</span><svg class="crest" viewBox="0 0 138 65" fill="none" aria-hidden="true"><path pathLength="1" d="M5 46C34 2 49 69 84 32Q110 4 132 22" stroke="currentColor" stroke-width="14" stroke-linecap="round"/></svg></span></span><span class="line"><span>флоатинг</span></span><span class="sr-only"> на озере Ключик</span></h1>
+        <h1 class="display" id="title" aria-label="Айс-флоатинг на озере Ключик"><span class="line"><span>Айс<span class="dash">-</span><svg class="crest" viewBox="0 0 138 65" fill="none" aria-hidden="true"><path id="crest-line" pathLength="1" d="M5 46C34 2 49 69 84 32Q110 4 132 22" stroke="currentColor" stroke-width="14" stroke-linecap="round"/></svg></span></span><span class="line"><span>флоатинг</span></span><span class="sr-only"> на озере Ключик</span></h1>
         <p class="hero-lead">Прогулка на сапах и невесомость<br>в ледяной воде</p>
         <div class="hero-actions">
           <a class="button button-red" href="#sessions">Выбрать сеанс <svg class="se" aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -89,9 +89,14 @@
           <svg aria-hidden="true" viewBox="0 0 24 46"><path d="M12 2v40M4 34l8 8 8-8" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" fill="none"/></svg>
         </a>
         <div class="slider-controls js" role="group" aria-label="Фотогалерея">
-          <span class="counter" aria-live="polite" aria-atomic="true"><span id="current">01</span><span class="progress"></span><span>03</span></span>
-          <button type="button" class="circle" aria-label="Предыдущий кадр" data-step="-1"><svg class="reverse" aria-hidden="true"><use href="#arrow"/></svg></button>
-          <button type="button" class="circle" aria-label="Следующий кадр" data-step="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <button type="button" class="slide-arrow" aria-label="Предыдущий кадр" data-step="-1"><svg class="reverse" aria-hidden="true"><use href="#arrow"/></svg></button>
+          <div class="slide-picker">
+            <button type="button" aria-label="Флоатинг на Ключике" aria-current="true"><svg aria-hidden="true" viewBox="-4 -4 146 73"><use href="#crest-line"/></svg></button>
+            <button type="button" aria-label="Вечер на Сурини"><svg aria-hidden="true" viewBox="-4 -4 146 73"><use href="#crest-line"/></svg></button>
+            <button type="button" aria-label="Подводный источник"><svg aria-hidden="true" viewBox="-4 -4 146 73"><use href="#crest-line"/></svg></button>
+          </div>
+          <button type="button" class="slide-arrow" aria-label="Следующий кадр" data-step="1"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <span class="sr-only" id="current" aria-live="polite" aria-atomic="true">Кадр 1 из 3. Флоатинг на Ключике</span>
         </div>
       </div>
     </section>
